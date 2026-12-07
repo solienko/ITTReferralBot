@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Data/Data.csproj" />
+  <Project Path="TelegramBot/TelegramBot.csproj">
+    <BuildDependency Project="Data/Data.csproj" />
+  </Project>
+  <Project Path="Tests/Tests.csproj" />
+  <Project Path="WebManager/WebManager.csproj">
+    <BuildDependency Project="Data/Data.csproj" />
+  </Project>
+</Solution>

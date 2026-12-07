@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Run All",
+    "Projects": [
+      {
+        "Path": "TelegramBot\\TelegramBot.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebManager\\WebManager.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
