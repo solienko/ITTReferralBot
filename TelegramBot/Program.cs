@@ -5,7 +5,7 @@ using Telegram.Bot.Types.Enums;
 using Telegram.Bot.Types.ReplyMarkups;
 
 using var cts = new CancellationTokenSource();
-var bot = new TelegramBotClient("8700809151:AAHYR_l4I-IRJgWajFRwdcQk7Eg7CtdKk_4", cancellationToken: cts.Token);
+var bot = new TelegramBotClient("", cancellationToken: cts.Token);
 var me = await bot.GetMe(cancellationToken: cts.Token);
 bot.OnError += OnError;
 bot.OnMessage += OnMessage;
